@@ -1,0 +1,1 @@
+# dinamik-bellek-yonetimi-sim
